@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | SecureAuth</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', path='css/style.css') }}">
+</head>
+<body>
+
+    <div class="login-container">
+
+        <div class="login-card">
+
+            <h1>Welcome Back!</h1>
+            <p class="subtitle">Login to your account</p>
+
+            <form id="loginForm">
+
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label>Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+                </div>
+
+                <div class="forgot-password">
+                 <a href="/forgot-password-page">Forgot Password?</a>
+                </div>
+
+                <button type="submit" id="loginButton">
+                    Login
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+
+            <p class="register-link">
+    Don't have an account?
+    <a href="/register-page">Register</a>
+</p>
+        </div>
+
+    </div>
+<script src="{{ url_for('static', path='js/script.js') }}"></script>
+</body>
+</html>
